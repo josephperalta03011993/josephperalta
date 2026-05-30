@@ -1,6 +1,6 @@
 # Joseph Peralta
 
-Hello, GitHub! 👋
+Hello, GitHub! 
 
 I'm Joseph Peralta, a Software Developer from the Philippines with experience in web and mobile application development. I enjoy building practical software solutions that help improve business processes, productivity, and user experience.
 
